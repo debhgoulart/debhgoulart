@@ -1,4 +1,4 @@
-# Hi, I'm Deborah 👋
+# Hi, I'm Deborah Goulart
 
 Full Stack Developer focused on Java, Spring Boot, Vue.js and modern web applications.
 
